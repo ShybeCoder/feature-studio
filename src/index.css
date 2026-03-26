@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --color-ink-950: #101a2b;
+  --color-ink-900: #15243b;
+  --color-ink-800: #203250;
+  --color-paper-50: #fff8ee;
+  --color-paper-100: #fff1dd;
+  --color-sun-400: #ffc96b;
+  --color-sun-500: #ffb347;
+  --color-coral-500: #ff6b4a;
+  --color-coral-600: #e25537;
+  --color-teal-400: #57c8b1;
+  --color-teal-500: #31af98;
+}
+
+:root {
+  color: #15243b;
+  background:
+    radial-gradient(circle at top left, rgba(255, 201, 107, 0.26), transparent 32%),
+    radial-gradient(circle at top right, rgba(87, 200, 177, 0.2), transparent 34%),
+    linear-gradient(180deg, #fff8ee 0%, #fff3e4 100%);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+.dark:root,
+.dark {
+  color: #fef4e7;
+  background:
+    radial-gradient(circle at top left, rgba(255, 107, 74, 0.18), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(87, 200, 177, 0.16), transparent 30%),
+    linear-gradient(180deg, #101a2b 0%, #15243b 100%);
+}
+
+html {
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background: transparent;
+}
+
+#root {
+  min-height: 100vh;
+}

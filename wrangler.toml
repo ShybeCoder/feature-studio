@@ -1,0 +1,7 @@
+name = "feature-studio"
+compatibility_date = "2025-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "feature-studio-db"
+database_id = "e64c9f29-9d90-453a-b45a-3955fd4fc866"
